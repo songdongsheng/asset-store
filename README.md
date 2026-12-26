@@ -272,11 +272,11 @@ dnf --color never reinstall --setopt=install_weak_deps=False -y --downloadonly -
 
 #### [openEuler](https://atomgit.com/openeuler/release-management/issues/1110) [24.03 LTS - 2030](https://www.openeuler.org/en/other/lifecycle/)
 - [aarch64-linux-gnu.2.38-openeuler-24.03 - **rolling**](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.38-openeuler-24.03)
+    - [aarch64-linux-gnu.2.38-20261223 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.38-openeuler-24.03-20261223)
     - [aarch64-linux-gnu.2.38-20261215 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.38-openeuler-24.03-20261215)
     - [aarch64-linux-gnu.2.38-20261207 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.38-openeuler-24.03-20261207)
-    - [aarch64-linux-gnu.2.38-20261201 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.38-openeuler-24.03-20261201)
 - ⚠️[<text style="color : #E67E22">loongarch64-linux-gnu.2.38-openeuler-24.03 - **rolling**</text>](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.38-openeuler-24.03)
-    - [*<text style="color : #E67E22">loongarch64-linux-gnu.2.38-20261218 - openEuler 24.03 (LTS-SP4)</text>*](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.38-openeuler-24.03-20261218)
+    - [*<text style="color : #E67E22">loongarch64-linux-gnu.2.38-20261221 - openEuler 24.03 (LTS-SP4)</text>*](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.38-openeuler-24.03-20261221)
     - [*<text style="color : #E67E22">loongarch64-linux-gnu.2.38-20261209 - openEuler 24.03 (LTS-SP4)</text>*](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.38-openeuler-24.03-20261209)
     - [*<text style="color : #E67E22">loongarch64-linux-gnu.2.38-20261130 - openEuler 24.03 (LTS-SP4)</text>*](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.38-openeuler-24.03-20261130)
 - ⚠️[<text style="color : red">riscv64-linux-gnu.2.38-openeuler-24.03</text> - **<text style="color : #7A52CC">RVA23U64</text> rolling**](https://github.com/songdongsheng/asset-store/releases/tag/riscv64-linux-gnu.2.38-openeuler-24.03)
@@ -284,9 +284,9 @@ dnf --color never reinstall --setopt=install_weak_deps=False -y --downloadonly -
     - [<text style="color : red">riscv64-linux-gnu.2.38-20250627 - openEuler 24.03 (LTS-SP2)</text>](https://github.com/songdongsheng/asset-store/releases/tag/riscv64-linux-gnu.2.38-openeuler-24.03-20250627)
     - [*<text style="color : red">riscv64-linux-gnu.2.38-20241230 - openEuler 24.03 (LTS-SP1)*</text>](https://github.com/songdongsheng/asset-store/releases/tag/riscv64-linux-gnu.2.38-openeuler-24.03-20241230)
 - [x86_64-linux-gnu.2.38-openeuler-24.03 - **rolling**](https://github.com/songdongsheng/asset-store/releases/tag/x86_64-linux-gnu.2.38-openeuler-24.03)
+    - [x86_64-linux-gnu.2.38-20261223 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/x86_64-linux-gnu.2.38-openeuler-24.03-20261223)
     - [x86_64-linux-gnu.2.38-20261215 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/x86_64-linux-gnu.2.38-openeuler-24.03-20261215)
     - [x86_64-linux-gnu.2.38-20261207 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/x86_64-linux-gnu.2.38-openeuler-24.03-20261207)
-    - [x86_64-linux-gnu.2.38-20261201 - openEuler 24.03 (LTS-SP4)](https://github.com/songdongsheng/asset-store/releases/tag/x86_64-linux-gnu.2.38-openeuler-24.03-20261201)
 
 ### Performance-optimized
 <!--
@@ -302,7 +302,7 @@ https://bugs.debian.org/cgi-bin/pkgreport.cgi?tag=glibc-2.43;users=debian-glibc@
     - [aarch64-linux-gnu.2.44-xe-20260918](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.44-xe-20260918)
     - [aarch64-linux-gnu.2.44-xe-20260908](https://github.com/songdongsheng/asset-store/releases/tag/aarch64-linux-gnu.2.44-xe-20260908)
 - loongarch64-linux-gnu.2.44 - [**rolling**](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.44) ([Debian Forky/14](https://snapshot.debian.org/archive/debian/) - [linux-libc-dev](https://deb.debian.org/debian/pool/main/l/linux/?C=M;O=D), [gcc](https://deb.debian.org/debian/pool/main/g/gcc-17/?C=M;O=D), [glibc](http://deb.debian.org/debian/pool/main/g/glibc/?C=M;O=D) & [libxcrypt](https://deb.debian.org/debian/pool/main/libx/libxcrypt/?C=M;O=D))
-    - [loongarch64-linux-gnu.2.44-20261223](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.44-20261223)
+    - [loongarch64-linux-gnu.2.44-20261225](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.44-20261225)
 - loongarch64-linux-gnu.2.44-xe - [**rolling**](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.44-xe)
     - [loongarch64-linux-gnu.2.44-xe-20261211](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.44-xe-20261211)
     - [loongarch64-linux-gnu.2.44-xe-20260918](https://github.com/songdongsheng/asset-store/releases/tag/loongarch64-linux-gnu.2.44-xe-20260918)
